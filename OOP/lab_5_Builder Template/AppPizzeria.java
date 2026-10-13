@@ -6,7 +6,5 @@ public class AppPizzeria {
         Chef dmitryNazarov = new Chef(new PizzaBilder());
         Pizza pepperoniPizza = dmitryNazarov.makePepperonni();
         System.out.println(pepperoniPizza);
-
     }
-
 }
