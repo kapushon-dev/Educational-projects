@@ -97,4 +97,11 @@ fun main() {
 
     val database = Database(p1,owner);
     println(database.size);
+
+    println("\n New  Practical Assignment \n");
+
+
+
+
+
 }
