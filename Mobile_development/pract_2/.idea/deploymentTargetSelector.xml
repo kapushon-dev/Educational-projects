@@ -16,10 +16,10 @@
       </SelectionState>
       <SelectionState runConfigName="unitTest">
         <option name="selectionMode" value="DROPDOWN" />
-        <DropdownSelection timestamp="2026-12-09T13:19:25.754458311Z">
+        <DropdownSelection timestamp="2026-12-03T16:04:26.646595695Z">
           <Target type="DEFAULT_BOOT">
             <handle>
-              <DeviceId pluginId="Wireless" identifier="serviceName=adb-useqnrljaqwonrge-Dduy7t (2)" />
+              <DeviceId pluginId="LocalEmulator" identifier="path=/home/gluk/.android/avd/Medium_Phone.avd" />
             </handle>
           </Target>
         </DropdownSelection>
