@@ -1,4 +1,4 @@
-package com.example.passwordmanager.ui.screens
+package com.example.passwordmanager.presentation.settings
 
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
@@ -36,7 +36,7 @@ fun SettingsScreen() {
 @Composable
 fun SettingsScreenPreview(){
     PasswordManagerTheme() {
-        LoginScreen()
+        SettingsScreen()
     }
 }
 

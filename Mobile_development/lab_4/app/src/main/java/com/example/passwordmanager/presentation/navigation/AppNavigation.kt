@@ -1,4 +1,4 @@
-package com.example.passwordmanager.ui.navigation
+package com.example.passwordmanager.presentation.navigation
 
 import androidx.compose.runtime.Composable
 import androidx.navigation.NavType
@@ -6,11 +6,11 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
-import com.example.passwordmanager.ui.screens.LoginScreen
-import com.example.passwordmanager.ui.screens.SettingsScreen
 import com.example.passwordmanager.presentation.add.AddPasswordRoute
 import com.example.passwordmanager.presentation.details.PasswordDetailsRoute
+import com.example.passwordmanager.presentation.login.LoginScreen
 import com.example.passwordmanager.presentation.list.PasswordListRoute
+import com.example.passwordmanager.presentation.settings.SettingsScreen
 
 @Composable
 fun AppNavigation() {
@@ -49,13 +49,6 @@ fun AppNavigation() {
                 onSaved = { navController.popBackStack() },
                 onNavigateBack = { navController.popBackStack() }
             )
-        }
-
-        composable("userData") {
-
-        }
-        composable("hairData") {
-
         }
     }
 }
