@@ -1,0 +1,4 @@
+# Додаткові правила R8 для цього проєкту.
+# AGP об'єднує всі файли правил із src/main/keepRules перед передаванням до R8.
+#
+# Докладніше: https://d.android.com/r/tools/r8/keep-rules

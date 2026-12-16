@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- glow -->
+    <path android:fillColor="#00000000" android:strokeColor="#4400E5FF" android:strokeWidth="6"
+        android:pathData="M40,50V40A14,14 0,0 1,68,40V50" />
+    <path android:fillColor="#00000000" android:strokeColor="#4400E5FF" android:strokeWidth="6"
+        android:pathData="M36,50H72L78,56V80L72,86H36L30,80V56Z" />
+    <!-- shackle -->
+    <path android:fillColor="#00000000" android:strokeColor="#00E5FF" android:strokeWidth="4"
+        android:pathData="M40,50V40A14,14 0,0 1,68,40V50" />
+    <!-- body (chamfered corners) -->
+    <path android:fillColor="#0A1628" android:strokeColor="#00E5FF" android:strokeWidth="2.5"
+        android:pathData="M36,50H72L78,56V80L72,86H36L30,80V56Z" />
+    <!-- circuit traces -->
+    <path android:fillColor="#00000000" android:strokeColor="#D946EF" android:strokeWidth="1.5"
+        android:pathData="M36,58H44L48,62M72,58H64L60,62M36,78H46M72,78H62" />
+    <!-- keyhole -->
+    <path android:fillColor="#FACC15" android:fillType="evenOdd"
+        android:pathData="M54,60A5,5 0,1 0,54,70A5,5 0,1 0,54,60ZM52,69H56L57.5,78H50.5Z" />
+</vector>

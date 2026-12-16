@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Правила резервного копіювання для пристроїв до Android 12 (API 31).
+     Локальна база сховища та налаштування не копіюються у зовнішні сховища. -->
+<full-backup-content>
+    <exclude domain="database" path="." />
+    <exclude domain="sharedpref" path="." />
+    <exclude domain="file" path="." />
+</full-backup-content>

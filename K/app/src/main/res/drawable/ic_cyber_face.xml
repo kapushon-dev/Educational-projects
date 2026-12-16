@@ -1,0 +1,47 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="128dp"
+    android:height="128dp"
+    android:viewportWidth="128"
+    android:viewportHeight="128">
+    <path
+        android:fillColor="@color/cyber_face_plate"
+        android:strokeColor="@color/cyber_primary"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.5"
+        android:pathData="M64,8L104,22L112,62L98,98L64,118L30,98L16,62L24,22Z" />
+    <path
+        android:fillColor="@color/cyber_face_visor"
+        android:strokeColor="@color/cyber_secondary"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2"
+        android:pathData="M36,48Q64,38 92,48L88,72Q64,86 40,72Z" />
+    <path
+        android:fillColor="@color/cyber_primary"
+        android:pathData="M48,58m-5,0a5,5 0,1 0,10 0a5,5 0,1 0,-10 0" />
+    <path
+        android:fillColor="@color/cyber_primary"
+        android:pathData="M80,58m-5,0a5,5 0,1 0,10 0a5,5 0,1 0,-10 0" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="@color/cyber_primary"
+        android:strokeLineCap="round"
+        android:strokeWidth="2"
+        android:pathData="M64,62L64,78" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="@color/cyber_secondary"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.5"
+        android:pathData="M48,88H60L64,84L68,88H80" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="@color/cyber_primary"
+        android:strokeAlpha="0.65"
+        android:strokeLineCap="round"
+        android:strokeWidth="2"
+        android:pathData="M28,58H36V72H28M100,58H92V72H100M24,38H20M104,38H108M24,82H20M104,82H108M64,8V18" />
+    <path
+        android:fillColor="@color/cyber_secondary"
+        android:pathData="M20,38m-2.5,0a2.5,2.5 0,1 0,5 0a2.5,2.5 0,1 0,-5 0M108,38m-2.5,0a2.5,2.5 0,1 0,5 0a2.5,2.5 0,1 0,-5 0M20,82m-2.5,0a2.5,2.5 0,1 0,5 0a2.5,2.5 0,1 0,-5 0M108,82m-2.5,0a2.5,2.5 0,1 0,5 0a2.5,2.5 0,1 0,-5 0" />
+</vector>

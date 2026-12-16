@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cyber_background">#05070F</color>
+    <color name="cyber_surface">#0B1220</color>
+    <color name="cyber_surface_panel">#0F1A2E</color>
+    <color name="cyber_surface_high">#16243D</color>
+    <color name="cyber_primary">#00E5FF</color>
+    <color name="cyber_secondary">#D946EF</color>
+    <color name="cyber_tertiary">#FACC15</color>
+    <color name="cyber_error">#FF4D6D</color>
+    <color name="cyber_outline">#2A6F8F</color>
+    <color name="cyber_text">#E6F1FF</color>
+    <color name="cyber_face_plate">#0A1628</color>
+    <color name="cyber_face_visor">#07111F</color>
+</resources>
